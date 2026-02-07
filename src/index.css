@@ -1,0 +1,15 @@
+body{
+  background-color: #127a6e;
+}
+
+div{
+  max-width: 400px;
+  margin: auto;
+  background: rgb(214, 149, 64);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+button{
+  margin-left: 5px ;
+}

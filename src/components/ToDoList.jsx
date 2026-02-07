@@ -5,7 +5,7 @@ function ToDoList({ todos, toggleComplete, deleteTodo, editTodo }) {
     <ul>
       {todos.map((todo) => (
         <ToDoItem
-          key={todo.id}
+          key={todo.id}   //unique key
           todo={todo}
           toggleComplete={toggleComplete}
           deleteTodo={deleteTodo}
